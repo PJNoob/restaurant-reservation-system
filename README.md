@@ -16,6 +16,61 @@ The implementation focuses on three core pillars: **intent-driven architecture**
 ![img.png](img.png)
 ---
 
+## Getting Started
+
+### Prerequisites
+
+- Python 3.10+
+- An API key from an OpenAI-compatible LLM provider (e.g. [Groq](https://console.groq.com) or [Together AI](https://api.together.xyz))
+
+### Installation
+
+```bash
+git clone <repo-url>
+cd restaurant-reservation-system
+pip install -r requirements.txt
+```
+
+### Environment Variables
+
+Copy `.env.example` to `.env` and fill in your own values — never commit a `.env` file with real credentials:
+
+```bash
+cp .env.example .env
+```
+
+| Variable | Required | Default | Description |
+|---|---|---|---|
+| `LLM_API_KEY` | Yes | — | API key for your LLM provider |
+| `LLM_API_URL` | No | `https://api.together.xyz/v1/chat/completions` | OpenAI-compatible chat completions endpoint. Use `https://api.groq.com/openai/v1/chat/completions` for Groq |
+| `LLM_MODEL` | No | `meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo` | Model name to request from the provider |
+
+### Restaurant Data
+
+A sample dataset of 75 restaurants ships in `data/restaurants.json`. To regenerate a fresh synthetic dataset:
+
+```bash
+cd data && python restaurant_generator.py
+```
+
+The reservations database (`data/reservations.db`, SQLite) is created automatically on first run — no manual setup needed.
+
+### Running the App
+
+```bash
+streamlit run app.py
+```
+
+Then open `http://localhost:8501` in your browser and start chatting with the assistant.
+
+### Running Tests
+
+```bash
+pytest tests/
+```
+
+---
+
 ## Approach
 
 ### Conversational AI Architecture

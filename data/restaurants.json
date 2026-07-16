@@ -1,0 +1,3579 @@
+[
+  {
+    "id": "696d8f95-5b63-4534-91c2-8931aacc977b",
+    "name": "Bella Notte",
+    "location": {
+      "address": "266 Main St",
+      "city": "Uptown",
+      "zipcode": "47491",
+      "coordinates": {
+        "lat": 40.703574,
+        "lng": -73.948481
+      }
+    },
+    "cuisine_types": [
+      "Italian"
+    ],
+    "price_range": "$$",
+    "rating": 3.6,
+    "capacity": 80,
+    "features": [
+      "wheelchair_accessible",
+      "outdoor_seating",
+      "wifi",
+      "live_music",
+      "bar"
+    ],
+    "ambiance": [
+      "romantic",
+      "upscale"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-245-7481",
+      "email": "info@bellanotte.com"
+    },
+    "description": "Experience authentic Italian cuisine in a casual, romantic atmosphere.",
+    "popular_dishes": [
+      "Italian Dish 1",
+      "Italian Dish 2",
+      "Italian Dish 3"
+    ]
+  },
+  {
+    "id": "a196cdf9-aec3-461b-be4b-ce4b20b479ef",
+    "name": "Bangkok Street",
+    "location": {
+      "address": "3279 Main St",
+      "city": "Eastside",
+      "zipcode": "74834",
+      "coordinates": {
+        "lat": 40.767852,
+        "lng": -73.908926
+      }
+    },
+    "cuisine_types": [
+      "Thai"
+    ],
+    "price_range": "$$",
+    "rating": 4.8,
+    "capacity": 50,
+    "features": [
+      "private_dining",
+      "outdoor_seating"
+    ],
+    "ambiance": [
+      "quiet",
+      "romantic",
+      "lively"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-706-7571",
+      "email": "info@bangkokstreet.com"
+    },
+    "description": "Experience authentic Thai cuisine in a quiet, casual atmosphere.",
+    "popular_dishes": [
+      "Thai Dish 1",
+      "Thai Dish 2",
+      "Thai Dish 3"
+    ]
+  },
+  {
+    "id": "9cc96c20-38a6-47a5-998d-6b86d0ae6917",
+    "name": "Gangnam Style - Westside",
+    "location": {
+      "address": "7857 Main St",
+      "city": "Westside",
+      "zipcode": "43139",
+      "coordinates": {
+        "lat": 40.731868,
+        "lng": -73.972646
+      }
+    },
+    "cuisine_types": [
+      "Korean"
+    ],
+    "price_range": "$$",
+    "rating": 4.3,
+    "capacity": 50,
+    "features": [
+      "private_dining",
+      "outdoor_seating",
+      "live_music",
+      "bar"
+    ],
+    "ambiance": [
+      "romantic",
+      "lively"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-705-4050",
+      "email": "info@gangnamstylewestside.com"
+    },
+    "description": "Experience authentic Korean cuisine in a upscale, family_friendly atmosphere.",
+    "popular_dishes": [
+      "Korean Dish 1",
+      "Korean Dish 2",
+      "Korean Dish 3"
+    ]
+  },
+  {
+    "id": "02442268-bf46-4f97-86cd-0720c1897b07",
+    "name": "Curry Corner",
+    "location": {
+      "address": "2142 Main St",
+      "city": "Downtown",
+      "zipcode": "24182",
+      "coordinates": {
+        "lat": 40.729282,
+        "lng": -73.927621
+      }
+    },
+    "cuisine_types": [
+      "Indian"
+    ],
+    "price_range": "$$$$",
+    "rating": 3.9,
+    "capacity": 30,
+    "features": [
+      "live_music",
+      "wifi",
+      "private_dining",
+      "bar"
+    ],
+    "ambiance": [
+      "romantic"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-338-4663",
+      "email": "info@currycorner.com"
+    },
+    "description": "Experience authentic Indian cuisine in a family_friendly, quiet atmosphere.",
+    "popular_dishes": [
+      "Indian Dish 1",
+      "Indian Dish 2",
+      "Indian Dish 3"
+    ]
+  },
+  {
+    "id": "c08e91b7-06c2-49ce-82cd-3115596971dc",
+    "name": "Pasta Paradise - Downtown",
+    "location": {
+      "address": "7230 Main St",
+      "city": "Downtown",
+      "zipcode": "11562",
+      "coordinates": {
+        "lat": 40.776504,
+        "lng": -73.928324
+      }
+    },
+    "cuisine_types": [
+      "Italian",
+      "Indian"
+    ],
+    "price_range": "$",
+    "rating": 3.8,
+    "capacity": 100,
+    "features": [
+      "outdoor_seating",
+      "wheelchair_accessible"
+    ],
+    "ambiance": [
+      "casual",
+      "family_friendly",
+      "trendy"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-774-9087",
+      "email": "info@pastaparadisedowntown.com"
+    },
+    "description": "Experience authentic Italian cuisine in a romantic, quiet atmosphere.",
+    "popular_dishes": [
+      "Italian Dish 1",
+      "Italian Dish 2",
+      "Italian Dish 3"
+    ]
+  },
+  {
+    "id": "d623d367-0215-4283-9161-b4d3755c9bc2",
+    "name": "Tokyo Bay",
+    "location": {
+      "address": "6465 Main St",
+      "city": "Downtown",
+      "zipcode": "79133",
+      "coordinates": {
+        "lat": 40.734509,
+        "lng": -73.953511
+      }
+    },
+    "cuisine_types": [
+      "Japanese",
+      "French"
+    ],
+    "price_range": "$$$",
+    "rating": 4.9,
+    "capacity": 40,
+    "features": [
+      "live_music",
+      "private_dining"
+    ],
+    "ambiance": [
+      "family_friendly",
+      "quiet"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-440-5521",
+      "email": "info@tokyobay.com"
+    },
+    "description": "Experience authentic Japanese cuisine in a romantic, upscale atmosphere.",
+    "popular_dishes": [
+      "Japanese Dish 1",
+      "Japanese Dish 2",
+      "Japanese Dish 3"
+    ]
+  },
+  {
+    "id": "6bb56a9c-289e-442a-864d-1dbc2ef4c68d",
+    "name": "Bangkok Street",
+    "location": {
+      "address": "6796 Main St",
+      "city": "Eastside",
+      "zipcode": "75649",
+      "coordinates": {
+        "lat": 40.757005,
+        "lng": -73.963815
+      }
+    },
+    "cuisine_types": [
+      "Thai",
+      "Mediterranean"
+    ],
+    "price_range": "$",
+    "rating": 4.6,
+    "capacity": 40,
+    "features": [
+      "wheelchair_accessible",
+      "wifi"
+    ],
+    "ambiance": [
+      "family_friendly"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-595-2724",
+      "email": "info@bangkokstreet.com"
+    },
+    "description": "Experience authentic Thai cuisine in a casual, family_friendly atmosphere.",
+    "popular_dishes": [
+      "Thai Dish 1",
+      "Thai Dish 2",
+      "Thai Dish 3"
+    ]
+  },
+  {
+    "id": "6b403354-b686-42eb-ae3a-c4059102a803",
+    "name": "El Mariachi",
+    "location": {
+      "address": "7243 Main St",
+      "city": "Uptown",
+      "zipcode": "23664",
+      "coordinates": {
+        "lat": 40.739908,
+        "lng": -73.919909
+      }
+    },
+    "cuisine_types": [
+      "Mexican",
+      "Japanese"
+    ],
+    "price_range": "$$$",
+    "rating": 4.2,
+    "capacity": 60,
+    "features": [
+      "parking",
+      "private_dining"
+    ],
+    "ambiance": [
+      "romantic",
+      "quiet",
+      "trendy"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-599-1829",
+      "email": "info@elmariachi.com"
+    },
+    "description": "Experience authentic Mexican cuisine in a casual, lively atmosphere.",
+    "popular_dishes": [
+      "Mexican Dish 1",
+      "Mexican Dish 2",
+      "Mexican Dish 3"
+    ]
+  },
+  {
+    "id": "10b2e86f-9c02-417e-b3e8-225e4ccc60d4",
+    "name": "Wasabi House",
+    "location": {
+      "address": "6132 Main St",
+      "city": "Midtown",
+      "zipcode": "17102",
+      "coordinates": {
+        "lat": 40.729895,
+        "lng": -73.905922
+      }
+    },
+    "cuisine_types": [
+      "Japanese"
+    ],
+    "price_range": "$$$",
+    "rating": 4.3,
+    "capacity": 30,
+    "features": [
+      "wifi",
+      "private_dining"
+    ],
+    "ambiance": [
+      "upscale",
+      "romantic"
+    ],
+    "opening_hours": {
+      "monday": "closed",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-493-2298",
+      "email": "info@wasabihouse.com"
+    },
+    "description": "Experience authentic Japanese cuisine in a family_friendly, casual atmosphere.",
+    "popular_dishes": [
+      "Japanese Dish 1",
+      "Japanese Dish 2",
+      "Japanese Dish 3"
+    ]
+  },
+  {
+    "id": "3099b0a8-1e5d-474b-af3e-d47a009d0ea0",
+    "name": "Sakura Sushi",
+    "location": {
+      "address": "6881 Main St",
+      "city": "Midtown",
+      "zipcode": "34395",
+      "coordinates": {
+        "lat": 40.736348,
+        "lng": -73.97303
+      }
+    },
+    "cuisine_types": [
+      "Japanese"
+    ],
+    "price_range": "$$$$",
+    "rating": 3.5,
+    "capacity": 50,
+    "features": [
+      "wifi",
+      "takeout"
+    ],
+    "ambiance": [
+      "romantic",
+      "upscale",
+      "quiet"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-142-9509",
+      "email": "info@sakurasushi.com"
+    },
+    "description": "Experience authentic Japanese cuisine in a quiet, family_friendly atmosphere.",
+    "popular_dishes": [
+      "Japanese Dish 1",
+      "Japanese Dish 2",
+      "Japanese Dish 3"
+    ]
+  },
+  {
+    "id": "3961e50a-3395-4262-a7d6-36f527a4fac3",
+    "name": "BBQ Garden - Downtown",
+    "location": {
+      "address": "5108 Main St",
+      "city": "Downtown",
+      "zipcode": "74908",
+      "coordinates": {
+        "lat": 40.713106,
+        "lng": -73.993125
+      }
+    },
+    "cuisine_types": [
+      "Korean"
+    ],
+    "price_range": "$$$",
+    "rating": 4.1,
+    "capacity": 40,
+    "features": [
+      "wifi",
+      "wheelchair_accessible"
+    ],
+    "ambiance": [
+      "lively",
+      "family_friendly"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-744-7739",
+      "email": "info@bbqgardendowntown.com"
+    },
+    "description": "Experience authentic Korean cuisine in a upscale, trendy atmosphere.",
+    "popular_dishes": [
+      "Korean Dish 1",
+      "Korean Dish 2",
+      "Korean Dish 3"
+    ]
+  },
+  {
+    "id": "10b0a13f-7580-48fc-823e-df8e5c13f71b",
+    "name": "Burger Republic - Eastside",
+    "location": {
+      "address": "3983 Main St",
+      "city": "Eastside",
+      "zipcode": "46941",
+      "coordinates": {
+        "lat": 40.784098,
+        "lng": -73.983434
+      }
+    },
+    "cuisine_types": [
+      "American",
+      "Mediterranean"
+    ],
+    "price_range": "$$",
+    "rating": 3.9,
+    "capacity": 100,
+    "features": [
+      "takeout",
+      "wifi",
+      "live_music"
+    ],
+    "ambiance": [
+      "trendy",
+      "quiet"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "closed"
+    },
+    "contact": {
+      "phone": "+1-555-172-3279",
+      "email": "info@burgerrepubliceastside.com"
+    },
+    "description": "Experience authentic American cuisine in a casual, quiet atmosphere.",
+    "popular_dishes": [
+      "American Dish 1",
+      "American Dish 2",
+      "American Dish 3"
+    ]
+  },
+  {
+    "id": "3c52981c-9029-4340-9e5d-981c20d6155d",
+    "name": "Cyprus Taverna - Eastside",
+    "location": {
+      "address": "8448 Main St",
+      "city": "Eastside",
+      "zipcode": "68370",
+      "coordinates": {
+        "lat": 40.781934,
+        "lng": -73.97246
+      }
+    },
+    "cuisine_types": [
+      "Mediterranean"
+    ],
+    "price_range": "$$$",
+    "rating": 4.7,
+    "capacity": 120,
+    "features": [
+      "bar",
+      "live_music",
+      "takeout",
+      "wheelchair_accessible"
+    ],
+    "ambiance": [
+      "trendy",
+      "family_friendly",
+      "romantic"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "closed"
+    },
+    "contact": {
+      "phone": "+1-555-518-8268",
+      "email": "info@cyprustavernaeastside.com"
+    },
+    "description": "Experience authentic Mediterranean cuisine in a lively, family_friendly atmosphere.",
+    "popular_dishes": [
+      "Mediterranean Dish 1",
+      "Mediterranean Dish 2",
+      "Mediterranean Dish 3"
+    ]
+  },
+  {
+    "id": "d7857005-c498-4467-835e-221dc100bf55",
+    "name": "Lotus Palace - Uptown",
+    "location": {
+      "address": "9728 Main St",
+      "city": "Uptown",
+      "zipcode": "96813",
+      "coordinates": {
+        "lat": 40.721583,
+        "lng": -73.949794
+      }
+    },
+    "cuisine_types": [
+      "Chinese"
+    ],
+    "price_range": "$$",
+    "rating": 4.2,
+    "capacity": 30,
+    "features": [
+      "bar",
+      "wifi",
+      "parking",
+      "outdoor_seating",
+      "private_dining"
+    ],
+    "ambiance": [
+      "lively",
+      "quiet",
+      "upscale"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-598-4948",
+      "email": "info@lotuspalaceuptown.com"
+    },
+    "description": "Experience authentic Chinese cuisine in a family_friendly, trendy atmosphere.",
+    "popular_dishes": [
+      "Chinese Dish 1",
+      "Chinese Dish 2",
+      "Chinese Dish 3"
+    ]
+  },
+  {
+    "id": "8fe70c3f-7880-4096-b1b2-872cc16e78f0",
+    "name": "Aegean Blue - Westside",
+    "location": {
+      "address": "5268 Main St",
+      "city": "Westside",
+      "zipcode": "94421",
+      "coordinates": {
+        "lat": 40.758578,
+        "lng": -73.952703
+      }
+    },
+    "cuisine_types": [
+      "Mediterranean"
+    ],
+    "price_range": "$",
+    "rating": 4.6,
+    "capacity": 80,
+    "features": [
+      "private_dining",
+      "bar",
+      "takeout",
+      "parking",
+      "live_music"
+    ],
+    "ambiance": [
+      "casual"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-980-7508",
+      "email": "info@aegeanbluewestside.com"
+    },
+    "description": "Experience authentic Mediterranean cuisine in a trendy, lively atmosphere.",
+    "popular_dishes": [
+      "Mediterranean Dish 1",
+      "Mediterranean Dish 2",
+      "Mediterranean Dish 3"
+    ]
+  },
+  {
+    "id": "ffeb90f3-e4f0-4724-80b8-b362e7e1b4da",
+    "name": "Curry Corner - Westside",
+    "location": {
+      "address": "6419 Main St",
+      "city": "Westside",
+      "zipcode": "26293",
+      "coordinates": {
+        "lat": 40.784605,
+        "lng": -73.971246
+      }
+    },
+    "cuisine_types": [
+      "Indian"
+    ],
+    "price_range": "$$$",
+    "rating": 4.5,
+    "capacity": 50,
+    "features": [
+      "live_music",
+      "parking",
+      "wifi",
+      "outdoor_seating"
+    ],
+    "ambiance": [
+      "upscale",
+      "quiet",
+      "romantic"
+    ],
+    "opening_hours": {
+      "monday": "closed",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "closed"
+    },
+    "contact": {
+      "phone": "+1-555-191-6692",
+      "email": "info@currycornerwestside.com"
+    },
+    "description": "Experience authentic Indian cuisine in a upscale, romantic atmosphere.",
+    "popular_dishes": [
+      "Indian Dish 1",
+      "Indian Dish 2",
+      "Indian Dish 3"
+    ]
+  },
+  {
+    "id": "f4234765-3e15-4a9b-8bfa-3157828b8fa4",
+    "name": "Bella Notte",
+    "location": {
+      "address": "7045 Main St",
+      "city": "Eastside",
+      "zipcode": "79814",
+      "coordinates": {
+        "lat": 40.730474,
+        "lng": -73.983183
+      }
+    },
+    "cuisine_types": [
+      "Italian"
+    ],
+    "price_range": "$$$$",
+    "rating": 4.4,
+    "capacity": 120,
+    "features": [
+      "live_music",
+      "private_dining",
+      "parking",
+      "wheelchair_accessible",
+      "takeout"
+    ],
+    "ambiance": [
+      "family_friendly"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-553-7061",
+      "email": "info@bellanotte.com"
+    },
+    "description": "Experience authentic Italian cuisine in a trendy, romantic atmosphere.",
+    "popular_dishes": [
+      "Italian Dish 1",
+      "Italian Dish 2",
+      "Italian Dish 3"
+    ]
+  },
+  {
+    "id": "1b605703-97b8-45c0-bbad-3992c154aaaf",
+    "name": "El Mariachi",
+    "location": {
+      "address": "8748 Main St",
+      "city": "Downtown",
+      "zipcode": "89122",
+      "coordinates": {
+        "lat": 40.785577,
+        "lng": -73.98151
+      }
+    },
+    "cuisine_types": [
+      "Mexican"
+    ],
+    "price_range": "$$$",
+    "rating": 3.7,
+    "capacity": 60,
+    "features": [
+      "parking",
+      "takeout"
+    ],
+    "ambiance": [
+      "trendy"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "closed"
+    },
+    "contact": {
+      "phone": "+1-555-193-8802",
+      "email": "info@elmariachi.com"
+    },
+    "description": "Experience authentic Mexican cuisine in a quiet, romantic atmosphere.",
+    "popular_dishes": [
+      "Mexican Dish 1",
+      "Mexican Dish 2",
+      "Mexican Dish 3"
+    ]
+  },
+  {
+    "id": "6c842d7b-8476-4846-8952-6c622b576d8b",
+    "name": "Seoul Kitchen",
+    "location": {
+      "address": "5457 Main St",
+      "city": "Midtown",
+      "zipcode": "42486",
+      "coordinates": {
+        "lat": 40.797489,
+        "lng": -73.974447
+      }
+    },
+    "cuisine_types": [
+      "Korean",
+      "Thai"
+    ],
+    "price_range": "$$",
+    "rating": 4.8,
+    "capacity": 50,
+    "features": [
+      "live_music",
+      "wifi"
+    ],
+    "ambiance": [
+      "lively"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-407-7634",
+      "email": "info@seoulkitchen.com"
+    },
+    "description": "Experience authentic Korean cuisine in a quiet, trendy atmosphere.",
+    "popular_dishes": [
+      "Korean Dish 1",
+      "Korean Dish 2",
+      "Korean Dish 3"
+    ]
+  },
+  {
+    "id": "05483415-54cc-4e44-aa1e-76c0a01d358a",
+    "name": "Chez Pierre",
+    "location": {
+      "address": "7107 Main St",
+      "city": "Midtown",
+      "zipcode": "69571",
+      "coordinates": {
+        "lat": 40.779015,
+        "lng": -73.91308
+      }
+    },
+    "cuisine_types": [
+      "French"
+    ],
+    "price_range": "$$$$",
+    "rating": 3.7,
+    "capacity": 100,
+    "features": [
+      "wifi",
+      "takeout",
+      "outdoor_seating",
+      "live_music"
+    ],
+    "ambiance": [
+      "lively",
+      "trendy"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-626-9269",
+      "email": "info@chezpierre.com"
+    },
+    "description": "Experience authentic French cuisine in a lively, trendy atmosphere.",
+    "popular_dishes": [
+      "French Dish 1",
+      "French Dish 2",
+      "French Dish 3"
+    ]
+  },
+  {
+    "id": "b6f63300-556e-4812-9623-d7520024a6aa",
+    "name": "Caf\u00e9 Paris - Uptown",
+    "location": {
+      "address": "1569 Main St",
+      "city": "Uptown",
+      "zipcode": "37748",
+      "coordinates": {
+        "lat": 40.78725,
+        "lng": -73.943998
+      }
+    },
+    "cuisine_types": [
+      "French",
+      "Korean"
+    ],
+    "price_range": "$",
+    "rating": 3.9,
+    "capacity": 60,
+    "features": [
+      "bar",
+      "wifi",
+      "parking"
+    ],
+    "ambiance": [
+      "trendy",
+      "lively"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-814-3359",
+      "email": "info@caf\u00e9parisuptown.com"
+    },
+    "description": "Experience authentic French cuisine in a family_friendly, lively atmosphere.",
+    "popular_dishes": [
+      "French Dish 1",
+      "French Dish 2",
+      "French Dish 3"
+    ]
+  },
+  {
+    "id": "6ace0609-a449-48e6-8eab-f20a94504e8b",
+    "name": "Tokyo Bay",
+    "location": {
+      "address": "7786 Main St",
+      "city": "Eastside",
+      "zipcode": "34923",
+      "coordinates": {
+        "lat": 40.798911,
+        "lng": -73.932121
+      }
+    },
+    "cuisine_types": [
+      "Japanese"
+    ],
+    "price_range": "$$$",
+    "rating": 3.7,
+    "capacity": 60,
+    "features": [
+      "bar",
+      "private_dining",
+      "takeout",
+      "wheelchair_accessible",
+      "live_music"
+    ],
+    "ambiance": [
+      "trendy"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "closed"
+    },
+    "contact": {
+      "phone": "+1-555-401-8263",
+      "email": "info@tokyobay.com"
+    },
+    "description": "Experience authentic Japanese cuisine in a trendy, romantic atmosphere.",
+    "popular_dishes": [
+      "Japanese Dish 1",
+      "Japanese Dish 2",
+      "Japanese Dish 3"
+    ]
+  },
+  {
+    "id": "94dccb33-9d29-4b93-adc9-79bfd8947347",
+    "name": "Aegean Blue - Downtown",
+    "location": {
+      "address": "8660 Main St",
+      "city": "Downtown",
+      "zipcode": "72008",
+      "coordinates": {
+        "lat": 40.734618,
+        "lng": -73.931253
+      }
+    },
+    "cuisine_types": [
+      "Mediterranean"
+    ],
+    "price_range": "$$",
+    "rating": 3.8,
+    "capacity": 100,
+    "features": [
+      "live_music",
+      "parking",
+      "outdoor_seating",
+      "bar"
+    ],
+    "ambiance": [
+      "family_friendly",
+      "quiet"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-983-3514",
+      "email": "info@aegeanbluedowntown.com"
+    },
+    "description": "Experience authentic Mediterranean cuisine in a trendy, lively atmosphere.",
+    "popular_dishes": [
+      "Mediterranean Dish 1",
+      "Mediterranean Dish 2",
+      "Mediterranean Dish 3"
+    ]
+  },
+  {
+    "id": "d5859ae3-b3d6-45a4-888f-9de341ebd25c",
+    "name": "Bella Notte",
+    "location": {
+      "address": "538 Main St",
+      "city": "Midtown",
+      "zipcode": "97258",
+      "coordinates": {
+        "lat": 40.761863,
+        "lng": -73.934802
+      }
+    },
+    "cuisine_types": [
+      "Italian"
+    ],
+    "price_range": "$",
+    "rating": 4.6,
+    "capacity": 80,
+    "features": [
+      "outdoor_seating",
+      "takeout",
+      "parking"
+    ],
+    "ambiance": [
+      "trendy",
+      "family_friendly",
+      "quiet"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-690-3461",
+      "email": "info@bellanotte.com"
+    },
+    "description": "Experience authentic Italian cuisine in a romantic, quiet atmosphere.",
+    "popular_dishes": [
+      "Italian Dish 1",
+      "Italian Dish 2",
+      "Italian Dish 3"
+    ]
+  },
+  {
+    "id": "69e720c8-1433-4eb7-80b4-c1a71a5187fc",
+    "name": "Jade Garden - Eastside",
+    "location": {
+      "address": "9463 Main St",
+      "city": "Eastside",
+      "zipcode": "60955",
+      "coordinates": {
+        "lat": 40.732129,
+        "lng": -73.906376
+      }
+    },
+    "cuisine_types": [
+      "Chinese"
+    ],
+    "price_range": "$$$$",
+    "rating": 4.4,
+    "capacity": 50,
+    "features": [
+      "private_dining",
+      "outdoor_seating",
+      "live_music",
+      "parking"
+    ],
+    "ambiance": [
+      "quiet",
+      "casual"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-982-3899",
+      "email": "info@jadegardeneastside.com"
+    },
+    "description": "Experience authentic Chinese cuisine in a romantic, lively atmosphere.",
+    "popular_dishes": [
+      "Chinese Dish 1",
+      "Chinese Dish 2",
+      "Chinese Dish 3"
+    ]
+  },
+  {
+    "id": "c76e5c3b-77bc-4981-9396-e69f73ae4b9e",
+    "name": "Spice Route",
+    "location": {
+      "address": "7871 Main St",
+      "city": "Eastside",
+      "zipcode": "14811",
+      "coordinates": {
+        "lat": 40.731378,
+        "lng": -73.910349
+      }
+    },
+    "cuisine_types": [
+      "Indian"
+    ],
+    "price_range": "$$",
+    "rating": 4.6,
+    "capacity": 60,
+    "features": [
+      "outdoor_seating",
+      "wifi",
+      "takeout"
+    ],
+    "ambiance": [
+      "romantic",
+      "upscale"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "closed"
+    },
+    "contact": {
+      "phone": "+1-555-879-1573",
+      "email": "info@spiceroute.com"
+    },
+    "description": "Experience authentic Indian cuisine in a upscale, casual atmosphere.",
+    "popular_dishes": [
+      "Indian Dish 1",
+      "Indian Dish 2",
+      "Indian Dish 3"
+    ]
+  },
+  {
+    "id": "f232ee6f-5c1b-42b0-bef0-81f899580637",
+    "name": "Pasta Paradise - Uptown",
+    "location": {
+      "address": "1550 Main St",
+      "city": "Uptown",
+      "zipcode": "42526",
+      "coordinates": {
+        "lat": 40.76693,
+        "lng": -73.967526
+      }
+    },
+    "cuisine_types": [
+      "Italian"
+    ],
+    "price_range": "$$",
+    "rating": 4.7,
+    "capacity": 30,
+    "features": [
+      "private_dining",
+      "wifi",
+      "live_music",
+      "wheelchair_accessible"
+    ],
+    "ambiance": [
+      "quiet"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-511-5624",
+      "email": "info@pastaparadiseuptown.com"
+    },
+    "description": "Experience authentic Italian cuisine in a upscale, lively atmosphere.",
+    "popular_dishes": [
+      "Italian Dish 1",
+      "Italian Dish 2",
+      "Italian Dish 3"
+    ]
+  },
+  {
+    "id": "487ccc61-cfe6-43d0-acbe-b87b5e8df477",
+    "name": "Diner Deluxe - Westside",
+    "location": {
+      "address": "8078 Main St",
+      "city": "Westside",
+      "zipcode": "23344",
+      "coordinates": {
+        "lat": 40.781261,
+        "lng": -73.991591
+      }
+    },
+    "cuisine_types": [
+      "American"
+    ],
+    "price_range": "$$$",
+    "rating": 4.6,
+    "capacity": 120,
+    "features": [
+      "bar",
+      "private_dining",
+      "takeout",
+      "wifi"
+    ],
+    "ambiance": [
+      "quiet"
+    ],
+    "opening_hours": {
+      "monday": "closed",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-243-4084",
+      "email": "info@dinerdeluxewestside.com"
+    },
+    "description": "Experience authentic American cuisine in a lively, quiet atmosphere.",
+    "popular_dishes": [
+      "American Dish 1",
+      "American Dish 2",
+      "American Dish 3"
+    ]
+  },
+  {
+    "id": "b241367f-e035-4e0f-8c42-b9757c9d6c61",
+    "name": "Aegean Blue",
+    "location": {
+      "address": "3455 Main St",
+      "city": "Uptown",
+      "zipcode": "81068",
+      "coordinates": {
+        "lat": 40.789831,
+        "lng": -73.95703
+      }
+    },
+    "cuisine_types": [
+      "Mediterranean"
+    ],
+    "price_range": "$$",
+    "rating": 4.6,
+    "capacity": 30,
+    "features": [
+      "parking",
+      "wifi",
+      "live_music"
+    ],
+    "ambiance": [
+      "trendy"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "closed"
+    },
+    "contact": {
+      "phone": "+1-555-663-2718",
+      "email": "info@aegeanblue.com"
+    },
+    "description": "Experience authentic Mediterranean cuisine in a lively, upscale atmosphere.",
+    "popular_dishes": [
+      "Mediterranean Dish 1",
+      "Mediterranean Dish 2",
+      "Mediterranean Dish 3"
+    ]
+  },
+  {
+    "id": "7d0673c0-a898-480d-9324-1d27dec91890",
+    "name": "Golden Dragon",
+    "location": {
+      "address": "1581 Main St",
+      "city": "Midtown",
+      "zipcode": "93438",
+      "coordinates": {
+        "lat": 40.759715,
+        "lng": -73.964232
+      }
+    },
+    "cuisine_types": [
+      "Chinese"
+    ],
+    "price_range": "$",
+    "rating": 4.3,
+    "capacity": 40,
+    "features": [
+      "bar",
+      "private_dining",
+      "takeout",
+      "wheelchair_accessible",
+      "live_music"
+    ],
+    "ambiance": [
+      "lively"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-413-4324",
+      "email": "info@goldendragon.com"
+    },
+    "description": "Experience authentic Chinese cuisine in a quiet, upscale atmosphere.",
+    "popular_dishes": [
+      "Chinese Dish 1",
+      "Chinese Dish 2",
+      "Chinese Dish 3"
+    ]
+  },
+  {
+    "id": "704a1825-a765-4c1a-a063-62b7bf42ca37",
+    "name": "Lemongrass",
+    "location": {
+      "address": "6604 Main St",
+      "city": "Eastside",
+      "zipcode": "64858",
+      "coordinates": {
+        "lat": 40.729522,
+        "lng": -73.955308
+      }
+    },
+    "cuisine_types": [
+      "Thai"
+    ],
+    "price_range": "$",
+    "rating": 3.6,
+    "capacity": 120,
+    "features": [
+      "wheelchair_accessible",
+      "takeout"
+    ],
+    "ambiance": [
+      "upscale",
+      "family_friendly",
+      "lively"
+    ],
+    "opening_hours": {
+      "monday": "closed",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-896-3417",
+      "email": "info@lemongrass.com"
+    },
+    "description": "Experience authentic Thai cuisine in a upscale, romantic atmosphere.",
+    "popular_dishes": [
+      "Thai Dish 1",
+      "Thai Dish 2",
+      "Thai Dish 3"
+    ]
+  },
+  {
+    "id": "d22cc654-8bf2-41eb-ab1a-65f348fe11c6",
+    "name": "La Dolce Vita",
+    "location": {
+      "address": "360 Main St",
+      "city": "Downtown",
+      "zipcode": "67549",
+      "coordinates": {
+        "lat": 40.79296,
+        "lng": -73.978492
+      }
+    },
+    "cuisine_types": [
+      "Italian",
+      "Mediterranean"
+    ],
+    "price_range": "$$$$",
+    "rating": 4.9,
+    "capacity": 40,
+    "features": [
+      "private_dining",
+      "live_music",
+      "takeout",
+      "wheelchair_accessible"
+    ],
+    "ambiance": [
+      "quiet",
+      "romantic"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-573-2721",
+      "email": "info@ladolcevita.com"
+    },
+    "description": "Experience authentic Italian cuisine in a lively, quiet atmosphere.",
+    "popular_dishes": [
+      "Italian Dish 1",
+      "Italian Dish 2",
+      "Italian Dish 3"
+    ]
+  },
+  {
+    "id": "67b7ffb6-3d94-4c99-9c3c-e2ca1001f7c4",
+    "name": "El Mariachi - Midtown",
+    "location": {
+      "address": "9779 Main St",
+      "city": "Midtown",
+      "zipcode": "18423",
+      "coordinates": {
+        "lat": 40.703927,
+        "lng": -73.923877
+      }
+    },
+    "cuisine_types": [
+      "Mexican"
+    ],
+    "price_range": "$$",
+    "rating": 4.7,
+    "capacity": 40,
+    "features": [
+      "live_music",
+      "outdoor_seating",
+      "bar",
+      "parking",
+      "wheelchair_accessible"
+    ],
+    "ambiance": [
+      "quiet",
+      "lively"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-330-5425",
+      "email": "info@elmariachimidtown.com"
+    },
+    "description": "Experience authentic Mexican cuisine in a family_friendly, romantic atmosphere.",
+    "popular_dishes": [
+      "Mexican Dish 1",
+      "Mexican Dish 2",
+      "Mexican Dish 3"
+    ]
+  },
+  {
+    "id": "1f9bd161-8edc-4a0c-9cba-5b83f9fdcbd6",
+    "name": "Olive Grove - Midtown",
+    "location": {
+      "address": "8975 Main St",
+      "city": "Midtown",
+      "zipcode": "56106",
+      "coordinates": {
+        "lat": 40.781678,
+        "lng": -73.910122
+      }
+    },
+    "cuisine_types": [
+      "Mediterranean",
+      "Japanese"
+    ],
+    "price_range": "$$$",
+    "rating": 5.0,
+    "capacity": 50,
+    "features": [
+      "parking",
+      "live_music"
+    ],
+    "ambiance": [
+      "family_friendly",
+      "casual",
+      "quiet"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-993-3343",
+      "email": "info@olivegrovemidtown.com"
+    },
+    "description": "Experience authentic Mediterranean cuisine in a trendy, upscale atmosphere.",
+    "popular_dishes": [
+      "Mediterranean Dish 1",
+      "Mediterranean Dish 2",
+      "Mediterranean Dish 3"
+    ]
+  },
+  {
+    "id": "f895693a-3236-4aac-b350-d1722dd6de4c",
+    "name": "Gangnam Style",
+    "location": {
+      "address": "1159 Main St",
+      "city": "Westside",
+      "zipcode": "39018",
+      "coordinates": {
+        "lat": 40.784208,
+        "lng": -73.964146
+      }
+    },
+    "cuisine_types": [
+      "Korean"
+    ],
+    "price_range": "$$",
+    "rating": 4.1,
+    "capacity": 120,
+    "features": [
+      "wifi",
+      "bar",
+      "private_dining"
+    ],
+    "ambiance": [
+      "quiet",
+      "casual"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "closed"
+    },
+    "contact": {
+      "phone": "+1-555-367-9224",
+      "email": "info@gangnamstyle.com"
+    },
+    "description": "Experience authentic Korean cuisine in a family_friendly, upscale atmosphere.",
+    "popular_dishes": [
+      "Korean Dish 1",
+      "Korean Dish 2",
+      "Korean Dish 3"
+    ]
+  },
+  {
+    "id": "8beb446f-c1f4-46d5-9aa7-fde2476558bd",
+    "name": "Casa Mexico - Westside",
+    "location": {
+      "address": "8636 Main St",
+      "city": "Westside",
+      "zipcode": "97018",
+      "coordinates": {
+        "lat": 40.761447,
+        "lng": -73.943142
+      }
+    },
+    "cuisine_types": [
+      "Mexican"
+    ],
+    "price_range": "$$$$",
+    "rating": 4.5,
+    "capacity": 60,
+    "features": [
+      "private_dining",
+      "outdoor_seating"
+    ],
+    "ambiance": [
+      "quiet",
+      "trendy"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-636-2471",
+      "email": "info@casamexicowestside.com"
+    },
+    "description": "Experience authentic Mexican cuisine in a trendy, upscale atmosphere.",
+    "popular_dishes": [
+      "Mexican Dish 1",
+      "Mexican Dish 2",
+      "Mexican Dish 3"
+    ]
+  },
+  {
+    "id": "872f61aa-1b16-4bd3-a05b-f9775870fa5b",
+    "name": "Lotus Palace - Eastside",
+    "location": {
+      "address": "5879 Main St",
+      "city": "Eastside",
+      "zipcode": "22023",
+      "coordinates": {
+        "lat": 40.756699,
+        "lng": -73.996141
+      }
+    },
+    "cuisine_types": [
+      "Chinese",
+      "Chinese"
+    ],
+    "price_range": "$$$",
+    "rating": 5.0,
+    "capacity": 50,
+    "features": [
+      "parking",
+      "takeout",
+      "private_dining",
+      "outdoor_seating"
+    ],
+    "ambiance": [
+      "romantic",
+      "trendy",
+      "lively"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-608-7459",
+      "email": "info@lotuspalaceeastside.com"
+    },
+    "description": "Experience authentic Chinese cuisine in a quiet, trendy atmosphere.",
+    "popular_dishes": [
+      "Chinese Dish 1",
+      "Chinese Dish 2",
+      "Chinese Dish 3"
+    ]
+  },
+  {
+    "id": "3bf112ff-a12b-4247-921a-f9312d588122",
+    "name": "Santorini",
+    "location": {
+      "address": "2098 Main St",
+      "city": "Midtown",
+      "zipcode": "55836",
+      "coordinates": {
+        "lat": 40.778458,
+        "lng": -73.979795
+      }
+    },
+    "cuisine_types": [
+      "Mediterranean"
+    ],
+    "price_range": "$$$$",
+    "rating": 3.9,
+    "capacity": 100,
+    "features": [
+      "takeout",
+      "wheelchair_accessible",
+      "parking",
+      "wifi",
+      "bar"
+    ],
+    "ambiance": [
+      "upscale"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-676-1032",
+      "email": "info@santorini.com"
+    },
+    "description": "Experience authentic Mediterranean cuisine in a lively, upscale atmosphere.",
+    "popular_dishes": [
+      "Mediterranean Dish 1",
+      "Mediterranean Dish 2",
+      "Mediterranean Dish 3"
+    ]
+  },
+  {
+    "id": "2d236658-d4e4-4977-a619-7cbd49a3eb6a",
+    "name": "Jade Garden",
+    "location": {
+      "address": "9896 Main St",
+      "city": "Midtown",
+      "zipcode": "84716",
+      "coordinates": {
+        "lat": 40.738669,
+        "lng": -73.997
+      }
+    },
+    "cuisine_types": [
+      "Chinese",
+      "Korean"
+    ],
+    "price_range": "$",
+    "rating": 3.7,
+    "capacity": 120,
+    "features": [
+      "live_music",
+      "wheelchair_accessible",
+      "parking"
+    ],
+    "ambiance": [
+      "family_friendly"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-882-5696",
+      "email": "info@jadegarden.com"
+    },
+    "description": "Experience authentic Chinese cuisine in a lively, quiet atmosphere.",
+    "popular_dishes": [
+      "Chinese Dish 1",
+      "Chinese Dish 2",
+      "Chinese Dish 3"
+    ]
+  },
+  {
+    "id": "3a92a957-943e-48ae-b679-32f8ff985b04",
+    "name": "Lotus Palace",
+    "location": {
+      "address": "804 Main St",
+      "city": "Uptown",
+      "zipcode": "83943",
+      "coordinates": {
+        "lat": 40.721382,
+        "lng": -73.930093
+      }
+    },
+    "cuisine_types": [
+      "Chinese"
+    ],
+    "price_range": "$$$",
+    "rating": 4.0,
+    "capacity": 120,
+    "features": [
+      "parking",
+      "wifi",
+      "live_music"
+    ],
+    "ambiance": [
+      "trendy"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-692-9045",
+      "email": "info@lotuspalace.com"
+    },
+    "description": "Experience authentic Chinese cuisine in a romantic, quiet atmosphere.",
+    "popular_dishes": [
+      "Chinese Dish 1",
+      "Chinese Dish 2",
+      "Chinese Dish 3"
+    ]
+  },
+  {
+    "id": "f2903d20-84f0-4207-bb43-6c39879e580c",
+    "name": "Casa Mexico",
+    "location": {
+      "address": "5870 Main St",
+      "city": "Downtown",
+      "zipcode": "73843",
+      "coordinates": {
+        "lat": 40.743358,
+        "lng": -73.960074
+      }
+    },
+    "cuisine_types": [
+      "Mexican"
+    ],
+    "price_range": "$$$$",
+    "rating": 4.3,
+    "capacity": 100,
+    "features": [
+      "live_music",
+      "outdoor_seating"
+    ],
+    "ambiance": [
+      "casual",
+      "family_friendly",
+      "upscale"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "closed"
+    },
+    "contact": {
+      "phone": "+1-555-865-8005",
+      "email": "info@casamexico.com"
+    },
+    "description": "Experience authentic Mexican cuisine in a upscale, trendy atmosphere.",
+    "popular_dishes": [
+      "Mexican Dish 1",
+      "Mexican Dish 2",
+      "Mexican Dish 3"
+    ]
+  },
+  {
+    "id": "074e11ca-18e8-4009-bd3b-fc128cd3b428",
+    "name": "Aztec Grill",
+    "location": {
+      "address": "3572 Main St",
+      "city": "Westside",
+      "zipcode": "30759",
+      "coordinates": {
+        "lat": 40.760458,
+        "lng": -73.921279
+      }
+    },
+    "cuisine_types": [
+      "Mexican",
+      "Korean"
+    ],
+    "price_range": "$$$$",
+    "rating": 3.7,
+    "capacity": 50,
+    "features": [
+      "wheelchair_accessible",
+      "bar",
+      "takeout",
+      "private_dining"
+    ],
+    "ambiance": [
+      "quiet",
+      "family_friendly"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-994-4557",
+      "email": "info@aztecgrill.com"
+    },
+    "description": "Experience authentic Mexican cuisine in a upscale, trendy atmosphere.",
+    "popular_dishes": [
+      "Mexican Dish 1",
+      "Mexican Dish 2",
+      "Mexican Dish 3"
+    ]
+  },
+  {
+    "id": "973b1ace-24c0-41a8-b035-84dfb6781354",
+    "name": "Taj Mahal",
+    "location": {
+      "address": "4092 Main St",
+      "city": "Eastside",
+      "zipcode": "47723",
+      "coordinates": {
+        "lat": 40.772492,
+        "lng": -73.985753
+      }
+    },
+    "cuisine_types": [
+      "Indian"
+    ],
+    "price_range": "$$",
+    "rating": 4.7,
+    "capacity": 50,
+    "features": [
+      "takeout",
+      "parking",
+      "bar"
+    ],
+    "ambiance": [
+      "casual",
+      "trendy"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "closed"
+    },
+    "contact": {
+      "phone": "+1-555-757-2373",
+      "email": "info@tajmahal.com"
+    },
+    "description": "Experience authentic Indian cuisine in a lively, upscale atmosphere.",
+    "popular_dishes": [
+      "Indian Dish 1",
+      "Indian Dish 2",
+      "Indian Dish 3"
+    ]
+  },
+  {
+    "id": "6d729c38-44ae-4c93-af57-30daf61943a1",
+    "name": "Aegean Blue",
+    "location": {
+      "address": "1941 Main St",
+      "city": "Uptown",
+      "zipcode": "73590",
+      "coordinates": {
+        "lat": 40.793437,
+        "lng": -73.977701
+      }
+    },
+    "cuisine_types": [
+      "Mediterranean"
+    ],
+    "price_range": "$$",
+    "rating": 4.2,
+    "capacity": 100,
+    "features": [
+      "takeout",
+      "live_music",
+      "parking"
+    ],
+    "ambiance": [
+      "lively",
+      "upscale",
+      "trendy"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-552-6015",
+      "email": "info@aegeanblue.com"
+    },
+    "description": "Experience authentic Mediterranean cuisine in a lively, casual atmosphere.",
+    "popular_dishes": [
+      "Mediterranean Dish 1",
+      "Mediterranean Dish 2",
+      "Mediterranean Dish 3"
+    ]
+  },
+  {
+    "id": "8b3a369d-f1f4-49df-8670-321e2827a065",
+    "name": "Thai Orchid",
+    "location": {
+      "address": "8875 Main St",
+      "city": "Uptown",
+      "zipcode": "52412",
+      "coordinates": {
+        "lat": 40.725986,
+        "lng": -73.980957
+      }
+    },
+    "cuisine_types": [
+      "Thai"
+    ],
+    "price_range": "$$",
+    "rating": 4.3,
+    "capacity": 100,
+    "features": [
+      "parking",
+      "wheelchair_accessible",
+      "wifi"
+    ],
+    "ambiance": [
+      "family_friendly"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-281-6505",
+      "email": "info@thaiorchid.com"
+    },
+    "description": "Experience authentic Thai cuisine in a trendy, family_friendly atmosphere.",
+    "popular_dishes": [
+      "Thai Dish 1",
+      "Thai Dish 2",
+      "Thai Dish 3"
+    ]
+  },
+  {
+    "id": "bf96470a-112b-46f1-bb79-f1db3830e7b3",
+    "name": "Zen Garden - Downtown",
+    "location": {
+      "address": "1008 Main St",
+      "city": "Downtown",
+      "zipcode": "98319",
+      "coordinates": {
+        "lat": 40.724178,
+        "lng": -73.909552
+      }
+    },
+    "cuisine_types": [
+      "Japanese",
+      "Chinese"
+    ],
+    "price_range": "$$$$",
+    "rating": 3.9,
+    "capacity": 100,
+    "features": [
+      "live_music",
+      "private_dining",
+      "bar",
+      "takeout",
+      "parking"
+    ],
+    "ambiance": [
+      "trendy",
+      "quiet",
+      "family_friendly"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-275-5753",
+      "email": "info@zengardendowntown.com"
+    },
+    "description": "Experience authentic Japanese cuisine in a romantic, quiet atmosphere.",
+    "popular_dishes": [
+      "Japanese Dish 1",
+      "Japanese Dish 2",
+      "Japanese Dish 3"
+    ]
+  },
+  {
+    "id": "41a009f6-aa63-4b63-ad66-3553858287c0",
+    "name": "Wasabi House - Westside",
+    "location": {
+      "address": "3966 Main St",
+      "city": "Westside",
+      "zipcode": "85320",
+      "coordinates": {
+        "lat": 40.728138,
+        "lng": -73.959031
+      }
+    },
+    "cuisine_types": [
+      "Japanese"
+    ],
+    "price_range": "$$$$",
+    "rating": 4.1,
+    "capacity": 30,
+    "features": [
+      "wheelchair_accessible",
+      "takeout",
+      "wifi",
+      "private_dining",
+      "parking"
+    ],
+    "ambiance": [
+      "romantic",
+      "family_friendly",
+      "quiet"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-806-1468",
+      "email": "info@wasabihousewestside.com"
+    },
+    "description": "Experience authentic Japanese cuisine in a romantic, quiet atmosphere.",
+    "popular_dishes": [
+      "Japanese Dish 1",
+      "Japanese Dish 2",
+      "Japanese Dish 3"
+    ]
+  },
+  {
+    "id": "510d91c5-82e1-4a85-8930-cbcc4bd2c748",
+    "name": "Romano's",
+    "location": {
+      "address": "1677 Main St",
+      "city": "Eastside",
+      "zipcode": "85270",
+      "coordinates": {
+        "lat": 40.752107,
+        "lng": -73.931674
+      }
+    },
+    "cuisine_types": [
+      "Italian"
+    ],
+    "price_range": "$$$$",
+    "rating": 3.5,
+    "capacity": 30,
+    "features": [
+      "outdoor_seating",
+      "private_dining",
+      "wheelchair_accessible",
+      "wifi",
+      "takeout"
+    ],
+    "ambiance": [
+      "casual",
+      "family_friendly",
+      "quiet"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-649-3485",
+      "email": "info@romano's.com"
+    },
+    "description": "Experience authentic Italian cuisine in a lively, upscale atmosphere.",
+    "popular_dishes": [
+      "Italian Dish 1",
+      "Italian Dish 2",
+      "Italian Dish 3"
+    ]
+  },
+  {
+    "id": "34ee439d-b69c-4e6d-b58e-aea89a7fc37b",
+    "name": "Golden Dragon",
+    "location": {
+      "address": "862 Main St",
+      "city": "Midtown",
+      "zipcode": "75471",
+      "coordinates": {
+        "lat": 40.714705,
+        "lng": -73.96315
+      }
+    },
+    "cuisine_types": [
+      "Chinese"
+    ],
+    "price_range": "$$$",
+    "rating": 4.2,
+    "capacity": 80,
+    "features": [
+      "wifi",
+      "takeout",
+      "wheelchair_accessible",
+      "private_dining"
+    ],
+    "ambiance": [
+      "trendy"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-416-2968",
+      "email": "info@goldendragon.com"
+    },
+    "description": "Experience authentic Chinese cuisine in a romantic, upscale atmosphere.",
+    "popular_dishes": [
+      "Chinese Dish 1",
+      "Chinese Dish 2",
+      "Chinese Dish 3"
+    ]
+  },
+  {
+    "id": "dc25f8b2-6014-473d-9cf5-8cbfca4ce731",
+    "name": "Caf\u00e9 Paris",
+    "location": {
+      "address": "4257 Main St",
+      "city": "Eastside",
+      "zipcode": "60924",
+      "coordinates": {
+        "lat": 40.720426,
+        "lng": -73.923418
+      }
+    },
+    "cuisine_types": [
+      "French"
+    ],
+    "price_range": "$",
+    "rating": 4.6,
+    "capacity": 40,
+    "features": [
+      "takeout",
+      "wifi"
+    ],
+    "ambiance": [
+      "family_friendly"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-218-7367",
+      "email": "info@caf\u00e9paris.com"
+    },
+    "description": "Experience authentic French cuisine in a family_friendly, quiet atmosphere.",
+    "popular_dishes": [
+      "French Dish 1",
+      "French Dish 2",
+      "French Dish 3"
+    ]
+  },
+  {
+    "id": "fd6dede5-3069-4d87-a6c0-316edb8b0ece",
+    "name": "Burger Republic",
+    "location": {
+      "address": "8855 Main St",
+      "city": "Uptown",
+      "zipcode": "60936",
+      "coordinates": {
+        "lat": 40.7141,
+        "lng": -73.930643
+      }
+    },
+    "cuisine_types": [
+      "American",
+      "Thai"
+    ],
+    "price_range": "$$",
+    "rating": 4.2,
+    "capacity": 30,
+    "features": [
+      "wheelchair_accessible",
+      "private_dining",
+      "takeout"
+    ],
+    "ambiance": [
+      "family_friendly"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-981-8273",
+      "email": "info@burgerrepublic.com"
+    },
+    "description": "Experience authentic American cuisine in a family_friendly, trendy atmosphere.",
+    "popular_dishes": [
+      "American Dish 1",
+      "American Dish 2",
+      "American Dish 3"
+    ]
+  },
+  {
+    "id": "29084c56-80e6-4f50-acd0-dca0fe6c67ee",
+    "name": "Tokyo Bay - Westside",
+    "location": {
+      "address": "9825 Main St",
+      "city": "Westside",
+      "zipcode": "41814",
+      "coordinates": {
+        "lat": 40.72561,
+        "lng": -73.974687
+      }
+    },
+    "cuisine_types": [
+      "Japanese"
+    ],
+    "price_range": "$$$",
+    "rating": 3.8,
+    "capacity": 40,
+    "features": [
+      "live_music",
+      "private_dining",
+      "wheelchair_accessible",
+      "bar",
+      "takeout"
+    ],
+    "ambiance": [
+      "quiet",
+      "upscale",
+      "lively"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-372-5636",
+      "email": "info@tokyobaywestside.com"
+    },
+    "description": "Experience authentic Japanese cuisine in a trendy, romantic atmosphere.",
+    "popular_dishes": [
+      "Japanese Dish 1",
+      "Japanese Dish 2",
+      "Japanese Dish 3"
+    ]
+  },
+  {
+    "id": "e9e76193-59b5-4cf4-aa74-8ddca79248a4",
+    "name": "Taco Fiesta",
+    "location": {
+      "address": "2285 Main St",
+      "city": "Downtown",
+      "zipcode": "75011",
+      "coordinates": {
+        "lat": 40.746886,
+        "lng": -73.960003
+      }
+    },
+    "cuisine_types": [
+      "Mexican",
+      "Mediterranean"
+    ],
+    "price_range": "$",
+    "rating": 4.4,
+    "capacity": 100,
+    "features": [
+      "private_dining",
+      "wifi",
+      "takeout"
+    ],
+    "ambiance": [
+      "lively",
+      "quiet",
+      "family_friendly"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-473-1790",
+      "email": "info@tacofiesta.com"
+    },
+    "description": "Experience authentic Mexican cuisine in a upscale, quiet atmosphere.",
+    "popular_dishes": [
+      "Mexican Dish 1",
+      "Mexican Dish 2",
+      "Mexican Dish 3"
+    ]
+  },
+  {
+    "id": "c04b8bfa-0b55-431a-9337-89ba59b46e6a",
+    "name": "Aztec Grill",
+    "location": {
+      "address": "5800 Main St",
+      "city": "Downtown",
+      "zipcode": "64329",
+      "coordinates": {
+        "lat": 40.744765,
+        "lng": -73.949149
+      }
+    },
+    "cuisine_types": [
+      "Mexican"
+    ],
+    "price_range": "$$$",
+    "rating": 3.5,
+    "capacity": 100,
+    "features": [
+      "outdoor_seating",
+      "wifi",
+      "bar",
+      "private_dining"
+    ],
+    "ambiance": [
+      "trendy",
+      "family_friendly"
+    ],
+    "opening_hours": {
+      "monday": "closed",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-471-5290",
+      "email": "info@aztecgrill.com"
+    },
+    "description": "Experience authentic Mexican cuisine in a family_friendly, upscale atmosphere.",
+    "popular_dishes": [
+      "Mexican Dish 1",
+      "Mexican Dish 2",
+      "Mexican Dish 3"
+    ]
+  },
+  {
+    "id": "989bd0ee-815d-4dea-9555-7d1a7d15ec38",
+    "name": "Steakhouse 101",
+    "location": {
+      "address": "9960 Main St",
+      "city": "Midtown",
+      "zipcode": "84355",
+      "coordinates": {
+        "lat": 40.783626,
+        "lng": -73.972965
+      }
+    },
+    "cuisine_types": [
+      "American"
+    ],
+    "price_range": "$$$",
+    "rating": 3.8,
+    "capacity": 100,
+    "features": [
+      "takeout",
+      "private_dining",
+      "wheelchair_accessible",
+      "live_music"
+    ],
+    "ambiance": [
+      "romantic"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-214-3297",
+      "email": "info@steakhouse101.com"
+    },
+    "description": "Experience authentic American cuisine in a quiet, trendy atmosphere.",
+    "popular_dishes": [
+      "American Dish 1",
+      "American Dish 2",
+      "American Dish 3"
+    ]
+  },
+  {
+    "id": "5d4d7bb6-fd1f-46ee-842c-17e6ecbbfcff",
+    "name": "Kimchi House",
+    "location": {
+      "address": "9068 Main St",
+      "city": "Uptown",
+      "zipcode": "55083",
+      "coordinates": {
+        "lat": 40.786404,
+        "lng": -73.921619
+      }
+    },
+    "cuisine_types": [
+      "Korean"
+    ],
+    "price_range": "$$",
+    "rating": 3.5,
+    "capacity": 120,
+    "features": [
+      "outdoor_seating",
+      "private_dining",
+      "bar",
+      "takeout"
+    ],
+    "ambiance": [
+      "family_friendly"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-882-2519",
+      "email": "info@kimchihouse.com"
+    },
+    "description": "Experience authentic Korean cuisine in a trendy, quiet atmosphere.",
+    "popular_dishes": [
+      "Korean Dish 1",
+      "Korean Dish 2",
+      "Korean Dish 3"
+    ]
+  },
+  {
+    "id": "391fc822-762d-4783-ae59-4976bf9a630c",
+    "name": "Thai Orchid",
+    "location": {
+      "address": "7375 Main St",
+      "city": "Downtown",
+      "zipcode": "55420",
+      "coordinates": {
+        "lat": 40.749554,
+        "lng": -73.955153
+      }
+    },
+    "cuisine_types": [
+      "Thai",
+      "American"
+    ],
+    "price_range": "$",
+    "rating": 4.6,
+    "capacity": 120,
+    "features": [
+      "private_dining",
+      "wifi"
+    ],
+    "ambiance": [
+      "casual",
+      "romantic",
+      "trendy"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-647-2922",
+      "email": "info@thaiorchid.com"
+    },
+    "description": "Experience authentic Thai cuisine in a romantic, upscale atmosphere.",
+    "popular_dishes": [
+      "Thai Dish 1",
+      "Thai Dish 2",
+      "Thai Dish 3"
+    ]
+  },
+  {
+    "id": "8cc515b3-9de0-4d9d-8122-1abcb9b186ad",
+    "name": "Bangkok Street",
+    "location": {
+      "address": "7055 Main St",
+      "city": "Eastside",
+      "zipcode": "40493",
+      "coordinates": {
+        "lat": 40.732839,
+        "lng": -73.993147
+      }
+    },
+    "cuisine_types": [
+      "Thai"
+    ],
+    "price_range": "$$$$",
+    "rating": 4.8,
+    "capacity": 60,
+    "features": [
+      "live_music",
+      "wifi"
+    ],
+    "ambiance": [
+      "casual",
+      "trendy"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-806-9795",
+      "email": "info@bangkokstreet.com"
+    },
+    "description": "Experience authentic Thai cuisine in a family_friendly, lively atmosphere.",
+    "popular_dishes": [
+      "Thai Dish 1",
+      "Thai Dish 2",
+      "Thai Dish 3"
+    ]
+  },
+  {
+    "id": "357c3650-72a5-4496-bdcc-d57b54f94233",
+    "name": "Tokyo Bay",
+    "location": {
+      "address": "8085 Main St",
+      "city": "Midtown",
+      "zipcode": "55465",
+      "coordinates": {
+        "lat": 40.7562,
+        "lng": -73.950145
+      }
+    },
+    "cuisine_types": [
+      "Japanese"
+    ],
+    "price_range": "$$$",
+    "rating": 3.7,
+    "capacity": 50,
+    "features": [
+      "outdoor_seating",
+      "wifi",
+      "wheelchair_accessible",
+      "bar"
+    ],
+    "ambiance": [
+      "upscale"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-541-2399",
+      "email": "info@tokyobay.com"
+    },
+    "description": "Experience authentic Japanese cuisine in a casual, quiet atmosphere.",
+    "popular_dishes": [
+      "Japanese Dish 1",
+      "Japanese Dish 2",
+      "Japanese Dish 3"
+    ]
+  },
+  {
+    "id": "3f101537-aa58-43c0-92da-18f298685e70",
+    "name": "Casa Mexico - Midtown",
+    "location": {
+      "address": "3647 Main St",
+      "city": "Midtown",
+      "zipcode": "78905",
+      "coordinates": {
+        "lat": 40.745682,
+        "lng": -73.978662
+      }
+    },
+    "cuisine_types": [
+      "Mexican",
+      "Chinese"
+    ],
+    "price_range": "$$$",
+    "rating": 3.6,
+    "capacity": 60,
+    "features": [
+      "private_dining",
+      "live_music"
+    ],
+    "ambiance": [
+      "casual",
+      "lively",
+      "upscale"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-668-2933",
+      "email": "info@casamexicomidtown.com"
+    },
+    "description": "Experience authentic Mexican cuisine in a upscale, lively atmosphere.",
+    "popular_dishes": [
+      "Mexican Dish 1",
+      "Mexican Dish 2",
+      "Mexican Dish 3"
+    ]
+  },
+  {
+    "id": "df70589a-4f09-4efb-83a7-c8e681ab47eb",
+    "name": "Kimchi House",
+    "location": {
+      "address": "7698 Main St",
+      "city": "Uptown",
+      "zipcode": "95417",
+      "coordinates": {
+        "lat": 40.761837,
+        "lng": -73.920968
+      }
+    },
+    "cuisine_types": [
+      "Korean"
+    ],
+    "price_range": "$$$",
+    "rating": 4.9,
+    "capacity": 100,
+    "features": [
+      "wifi",
+      "private_dining",
+      "bar"
+    ],
+    "ambiance": [
+      "quiet",
+      "romantic"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "closed"
+    },
+    "contact": {
+      "phone": "+1-555-807-1267",
+      "email": "info@kimchihouse.com"
+    },
+    "description": "Experience authentic Korean cuisine in a quiet, family_friendly atmosphere.",
+    "popular_dishes": [
+      "Korean Dish 1",
+      "Korean Dish 2",
+      "Korean Dish 3"
+    ]
+  },
+  {
+    "id": "10750264-d533-4b20-82fd-3c3e670d2fd7",
+    "name": "La Dolce Vita - Downtown",
+    "location": {
+      "address": "6123 Main St",
+      "city": "Downtown",
+      "zipcode": "47195",
+      "coordinates": {
+        "lat": 40.741115,
+        "lng": -73.949822
+      }
+    },
+    "cuisine_types": [
+      "Italian",
+      "Chinese"
+    ],
+    "price_range": "$",
+    "rating": 4.7,
+    "capacity": 60,
+    "features": [
+      "parking",
+      "wifi",
+      "live_music",
+      "bar",
+      "wheelchair_accessible"
+    ],
+    "ambiance": [
+      "trendy"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-552-2097",
+      "email": "info@ladolcevitadowntown.com"
+    },
+    "description": "Experience authentic Italian cuisine in a quiet, family_friendly atmosphere.",
+    "popular_dishes": [
+      "Italian Dish 1",
+      "Italian Dish 2",
+      "Italian Dish 3"
+    ]
+  },
+  {
+    "id": "6fb3a5cb-49ba-46b1-acb9-21d9d7b796a8",
+    "name": "Seoul Kitchen",
+    "location": {
+      "address": "663 Main St",
+      "city": "Midtown",
+      "zipcode": "42622",
+      "coordinates": {
+        "lat": 40.77125,
+        "lng": -73.931863
+      }
+    },
+    "cuisine_types": [
+      "Korean",
+      "Korean"
+    ],
+    "price_range": "$$",
+    "rating": 4.1,
+    "capacity": 120,
+    "features": [
+      "wifi",
+      "private_dining",
+      "wheelchair_accessible"
+    ],
+    "ambiance": [
+      "casual",
+      "upscale",
+      "lively"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-607-6438",
+      "email": "info@seoulkitchen.com"
+    },
+    "description": "Experience authentic Korean cuisine in a quiet, upscale atmosphere.",
+    "popular_dishes": [
+      "Korean Dish 1",
+      "Korean Dish 2",
+      "Korean Dish 3"
+    ]
+  },
+  {
+    "id": "7aec2317-c020-4e2f-b96e-8ceafcf7e87c",
+    "name": "Taj Mahal",
+    "location": {
+      "address": "8536 Main St",
+      "city": "Midtown",
+      "zipcode": "26570",
+      "coordinates": {
+        "lat": 40.738505,
+        "lng": -73.937641
+      }
+    },
+    "cuisine_types": [
+      "Indian"
+    ],
+    "price_range": "$",
+    "rating": 4.2,
+    "capacity": 40,
+    "features": [
+      "outdoor_seating",
+      "takeout"
+    ],
+    "ambiance": [
+      "lively",
+      "romantic",
+      "quiet"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-243-5942",
+      "email": "info@tajmahal.com"
+    },
+    "description": "Experience authentic Indian cuisine in a trendy, upscale atmosphere.",
+    "popular_dishes": [
+      "Indian Dish 1",
+      "Indian Dish 2",
+      "Indian Dish 3"
+    ]
+  },
+  {
+    "id": "49c86366-0ffe-4cb5-abdf-13fee3a29422",
+    "name": "Lemongrass",
+    "location": {
+      "address": "8988 Main St",
+      "city": "Eastside",
+      "zipcode": "54423",
+      "coordinates": {
+        "lat": 40.780265,
+        "lng": -73.934022
+      }
+    },
+    "cuisine_types": [
+      "Thai"
+    ],
+    "price_range": "$$$$",
+    "rating": 4.6,
+    "capacity": 40,
+    "features": [
+      "bar",
+      "outdoor_seating"
+    ],
+    "ambiance": [
+      "family_friendly",
+      "casual"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-220-9723",
+      "email": "info@lemongrass.com"
+    },
+    "description": "Experience authentic Thai cuisine in a trendy, upscale atmosphere.",
+    "popular_dishes": [
+      "Thai Dish 1",
+      "Thai Dish 2",
+      "Thai Dish 3"
+    ]
+  },
+  {
+    "id": "f3f2f1cb-b8f0-45d5-b6d4-436dcb2c2194",
+    "name": "Curry Corner - Uptown",
+    "location": {
+      "address": "9438 Main St",
+      "city": "Uptown",
+      "zipcode": "88485",
+      "coordinates": {
+        "lat": 40.783083,
+        "lng": -73.992417
+      }
+    },
+    "cuisine_types": [
+      "Indian"
+    ],
+    "price_range": "$$$$",
+    "rating": 4.9,
+    "capacity": 50,
+    "features": [
+      "bar",
+      "live_music",
+      "private_dining"
+    ],
+    "ambiance": [
+      "upscale",
+      "romantic",
+      "family_friendly"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-853-4494",
+      "email": "info@currycorneruptown.com"
+    },
+    "description": "Experience authentic Indian cuisine in a casual, romantic atmosphere.",
+    "popular_dishes": [
+      "Indian Dish 1",
+      "Indian Dish 2",
+      "Indian Dish 3"
+    ]
+  },
+  {
+    "id": "e4a10c58-64bf-4dee-b4c4-a56af0567a71",
+    "name": "Bangkok Street - Westside",
+    "location": {
+      "address": "8005 Main St",
+      "city": "Westside",
+      "zipcode": "76891",
+      "coordinates": {
+        "lat": 40.755334,
+        "lng": -73.98082
+      }
+    },
+    "cuisine_types": [
+      "Thai"
+    ],
+    "price_range": "$$$$",
+    "rating": 4.0,
+    "capacity": 40,
+    "features": [
+      "outdoor_seating",
+      "live_music",
+      "takeout"
+    ],
+    "ambiance": [
+      "family_friendly",
+      "romantic",
+      "quiet"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-900-8362",
+      "email": "info@bangkokstreetwestside.com"
+    },
+    "description": "Experience authentic Thai cuisine in a upscale, trendy atmosphere.",
+    "popular_dishes": [
+      "Thai Dish 1",
+      "Thai Dish 2",
+      "Thai Dish 3"
+    ]
+  },
+  {
+    "id": "e06f24d4-35fc-4308-90b0-8c0f1405c050",
+    "name": "El Mariachi",
+    "location": {
+      "address": "3889 Main St",
+      "city": "Westside",
+      "zipcode": "48640",
+      "coordinates": {
+        "lat": 40.709267,
+        "lng": -73.938663
+      }
+    },
+    "cuisine_types": [
+      "Mexican"
+    ],
+    "price_range": "$$$$",
+    "rating": 3.8,
+    "capacity": 60,
+    "features": [
+      "live_music",
+      "private_dining",
+      "outdoor_seating"
+    ],
+    "ambiance": [
+      "romantic"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-648-3763",
+      "email": "info@elmariachi.com"
+    },
+    "description": "Experience authentic Mexican cuisine in a trendy, upscale atmosphere.",
+    "popular_dishes": [
+      "Mexican Dish 1",
+      "Mexican Dish 2",
+      "Mexican Dish 3"
+    ]
+  },
+  {
+    "id": "afcb9202-30fe-4760-b1bc-0ec2c412728c",
+    "name": "BBQ Garden - Eastside",
+    "location": {
+      "address": "4857 Main St",
+      "city": "Eastside",
+      "zipcode": "28613",
+      "coordinates": {
+        "lat": 40.754584,
+        "lng": -73.976107
+      }
+    },
+    "cuisine_types": [
+      "Korean"
+    ],
+    "price_range": "$$",
+    "rating": 4.4,
+    "capacity": 40,
+    "features": [
+      "outdoor_seating",
+      "wheelchair_accessible",
+      "takeout",
+      "wifi"
+    ],
+    "ambiance": [
+      "lively",
+      "romantic",
+      "family_friendly"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-389-1039",
+      "email": "info@bbqgardeneastside.com"
+    },
+    "description": "Experience authentic Korean cuisine in a upscale, romantic atmosphere.",
+    "popular_dishes": [
+      "Korean Dish 1",
+      "Korean Dish 2",
+      "Korean Dish 3"
+    ]
+  },
+  {
+    "id": "c4f90baf-30fe-4018-ab7b-715b238d7f6d",
+    "name": "Kimchi House",
+    "location": {
+      "address": "9941 Main St",
+      "city": "Downtown",
+      "zipcode": "11710",
+      "coordinates": {
+        "lat": 40.715208,
+        "lng": -73.941282
+      }
+    },
+    "cuisine_types": [
+      "Korean",
+      "Indian"
+    ],
+    "price_range": "$",
+    "rating": 4.9,
+    "capacity": 60,
+    "features": [
+      "outdoor_seating",
+      "parking",
+      "live_music",
+      "takeout"
+    ],
+    "ambiance": [
+      "trendy"
+    ],
+    "opening_hours": {
+      "monday": "closed",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "closed"
+    },
+    "contact": {
+      "phone": "+1-555-824-8511",
+      "email": "info@kimchihouse.com"
+    },
+    "description": "Experience authentic Korean cuisine in a upscale, romantic atmosphere.",
+    "popular_dishes": [
+      "Korean Dish 1",
+      "Korean Dish 2",
+      "Korean Dish 3"
+    ]
+  },
+  {
+    "id": "b50ce8f5-0203-4020-8d7b-8ff69e68e1bc",
+    "name": "Caf\u00e9 Paris - Westside",
+    "location": {
+      "address": "1887 Main St",
+      "city": "Westside",
+      "zipcode": "15293",
+      "coordinates": {
+        "lat": 40.751254,
+        "lng": -73.944165
+      }
+    },
+    "cuisine_types": [
+      "French"
+    ],
+    "price_range": "$$$$",
+    "rating": 4.2,
+    "capacity": 80,
+    "features": [
+      "wheelchair_accessible",
+      "outdoor_seating",
+      "bar",
+      "private_dining",
+      "wifi"
+    ],
+    "ambiance": [
+      "romantic",
+      "upscale"
+    ],
+    "opening_hours": {
+      "monday": "closed",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-765-1968",
+      "email": "info@caf\u00e9pariswestside.com"
+    },
+    "description": "Experience authentic French cuisine in a romantic, casual atmosphere.",
+    "popular_dishes": [
+      "French Dish 1",
+      "French Dish 2",
+      "French Dish 3"
+    ]
+  },
+  {
+    "id": "cb85f13c-40c2-42e3-8c41-cda3d2d1823b",
+    "name": "Steakhouse 101",
+    "location": {
+      "address": "3219 Main St",
+      "city": "Downtown",
+      "zipcode": "21467",
+      "coordinates": {
+        "lat": 40.742615,
+        "lng": -73.940573
+      }
+    },
+    "cuisine_types": [
+      "American"
+    ],
+    "price_range": "$$$$",
+    "rating": 3.6,
+    "capacity": 120,
+    "features": [
+      "outdoor_seating",
+      "bar",
+      "live_music",
+      "wheelchair_accessible",
+      "parking"
+    ],
+    "ambiance": [
+      "quiet",
+      "casual",
+      "romantic"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-234-5503",
+      "email": "info@steakhouse101.com"
+    },
+    "description": "Experience authentic American cuisine in a upscale, romantic atmosphere.",
+    "popular_dishes": [
+      "American Dish 1",
+      "American Dish 2",
+      "American Dish 3"
+    ]
+  },
+  {
+    "id": "1e943beb-5047-4973-bef3-dc20819bf873",
+    "name": "Aegean Blue",
+    "location": {
+      "address": "2839 Main St",
+      "city": "Westside",
+      "zipcode": "10086",
+      "coordinates": {
+        "lat": 40.740862,
+        "lng": -73.971895
+      }
+    },
+    "cuisine_types": [
+      "Mediterranean",
+      "French"
+    ],
+    "price_range": "$$",
+    "rating": 4.8,
+    "capacity": 50,
+    "features": [
+      "wheelchair_accessible",
+      "bar",
+      "takeout",
+      "outdoor_seating"
+    ],
+    "ambiance": [
+      "trendy"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-238-5424",
+      "email": "info@aegeanblue.com"
+    },
+    "description": "Experience authentic Mediterranean cuisine in a casual, trendy atmosphere.",
+    "popular_dishes": [
+      "Mediterranean Dish 1",
+      "Mediterranean Dish 2",
+      "Mediterranean Dish 3"
+    ]
+  },
+  {
+    "id": "3c7f176c-179f-4408-a2d5-c15bea0afbcc",
+    "name": "Taj Mahal - Uptown",
+    "location": {
+      "address": "1909 Main St",
+      "city": "Uptown",
+      "zipcode": "58518",
+      "coordinates": {
+        "lat": 40.718647,
+        "lng": -73.935774
+      }
+    },
+    "cuisine_types": [
+      "Indian"
+    ],
+    "price_range": "$$$$",
+    "rating": 4.5,
+    "capacity": 30,
+    "features": [
+      "bar",
+      "takeout",
+      "wifi",
+      "parking",
+      "wheelchair_accessible"
+    ],
+    "ambiance": [
+      "family_friendly"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-495-2746",
+      "email": "info@tajmahaluptown.com"
+    },
+    "description": "Experience authentic Indian cuisine in a family_friendly, upscale atmosphere.",
+    "popular_dishes": [
+      "Indian Dish 1",
+      "Indian Dish 2",
+      "Indian Dish 3"
+    ]
+  },
+  {
+    "id": "fcc2d55f-62b8-46f5-83d4-4c2f971bd1cf",
+    "name": "Caf\u00e9 Paris",
+    "location": {
+      "address": "5591 Main St",
+      "city": "Midtown",
+      "zipcode": "60012",
+      "coordinates": {
+        "lat": 40.782266,
+        "lng": -73.988927
+      }
+    },
+    "cuisine_types": [
+      "French"
+    ],
+    "price_range": "$$$",
+    "rating": 4.9,
+    "capacity": 80,
+    "features": [
+      "live_music",
+      "outdoor_seating",
+      "private_dining"
+    ],
+    "ambiance": [
+      "upscale"
+    ],
+    "opening_hours": {
+      "monday": "11:00-22:00",
+      "tuesday": "11:00-22:00",
+      "wednesday": "11:00-22:00",
+      "thursday": "11:00-22:00",
+      "friday": "11:00-23:00",
+      "saturday": "11:00-23:00",
+      "sunday": "11:00-21:00"
+    },
+    "contact": {
+      "phone": "+1-555-475-2388",
+      "email": "info@caf\u00e9paris.com"
+    },
+    "description": "Experience authentic French cuisine in a casual, trendy atmosphere.",
+    "popular_dishes": [
+      "French Dish 1",
+      "French Dish 2",
+      "French Dish 3"
+    ]
+  }
+]
